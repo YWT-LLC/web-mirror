@@ -46,7 +46,7 @@ extension Config on Product {
         Product.sos => 'Insta SOS',
       };
 
-  ImageProvider image(EzCP config) => switch (this) {
+  ImageProvider image(EzProvider config) => switch (this) {
         Product.a11how => a11howImage,
         Product.coi => coiPondImage,
         Product.liminal => liminalImage,
@@ -82,11 +82,11 @@ extension Config on Product {
       };
 
   String get versionFallback => switch (this) {
-        Product.a11how => '1.1.1',
+        Product.a11how => '1.1.2',
         Product.coi => '1.0.1',
-        Product.liminal => '1.1.3',
-        Product.oui => '13.2.0',
+        Product.liminal => '1.2.1',
+        Product.oui => '13.2.1',
         Product.presents => '1.0.0',
-        Product.sos => '3.1.1',
+        Product.sos => '3.1.2',
       };
 }

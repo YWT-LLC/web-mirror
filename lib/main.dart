@@ -183,6 +183,20 @@ final List<RouteBase> routes = <RouteBase>[
   ),
 ];
 
+final GoRouter _router = GoRouter(
+  navigatorKey: ezRootNav,
+  initialLocation: homePath,
+  errorBuilder: (_, __) => const ErrorScreen(),
+  routes: <RouteBase>[
+    GoRoute(
+      path: homePath,
+      name: homeName,
+      builder: (_, GoRouterState state) => const HomeScreen(),
+      routes: routes,
+    ),
+  ],
+);
+
 // Define the app //
 
 class Website extends StatelessWidget {
@@ -204,20 +218,7 @@ class Website extends StatelessWidget {
         locale: storedLocale,
         el10n: storedOUILang,
         appCache: WebsiteCache(storedLocale, storedLang),
-        routerConfig: GoRouter(
-          navigatorKey: ezRootNav,
-          initialLocation: homePath,
-          errorBuilder: (_, __) => const ErrorScreen(),
-          routes: <RouteBase>[
-            // Home/intro
-            GoRoute(
-              path: homePath,
-              name: homeName,
-              builder: (_, GoRouterState state) => const HomeScreen(),
-              routes: routes,
-            ),
-          ],
-        ),
+        routerConfig: _router,
       );
 }
 
@@ -227,7 +228,7 @@ void main() async {
   WidgetsFlutterBinding.ensureInitialized();
   await SystemChrome.setPreferredOrientations(DeviceOrientation.values);
 
-  EzCM.init(
+  EzManager.init(
     appName: 'website',
     androidPackage: null,
     assetPaths: assetPaths,

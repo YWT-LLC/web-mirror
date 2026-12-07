@@ -27,7 +27,7 @@ class _HomeScreenState extends State<HomeScreen> {
   int index = 0;
 
   /// Styles the index buttons based on [index]
-  StepStyle? _style(EzCP config, int indexTarget) {
+  StepStyle? _style(EzProvider config, int indexTarget) {
     if (index > indexTarget) {
       // Passed
       return StepStyle(
@@ -59,7 +59,8 @@ class _HomeScreenState extends State<HomeScreen> {
   }
 
   /// Defines [Stepper] navigation buttons
-  List<Widget> stepButtons(EzCP config, ControlsDetails details) => switch (details.stepIndex) {
+  List<Widget> stepButtons(EzProvider config, ControlsDetails details) =>
+      switch (details.stepIndex) {
         0 => <Widget>[
             EzTextIconButton(
               config,
@@ -125,8 +126,8 @@ class _HomeScreenState extends State<HomeScreen> {
   // Return the build //
 
   @override
-  Widget build(BuildContext context) => Consumer<EzCP>(
-        builder: (_, EzCP config, __) {
+  Widget build(BuildContext context) => Consumer<EzProvider>(
+        builder: (_, EzProvider config, __) {
           final Widget logoAnim = ywt.LogoAnimation(
             colorScheme: config.theme.colorScheme,
             semantics: l10n(config).hsAnimLabel,

@@ -11,7 +11,7 @@ import 'package:line_icons/line_icons.dart';
 import 'package:material_ui/material_ui.dart';
 
 class IconLink extends StatelessWidget {
-  final EzCP config;
+  final EzProvider config;
 
   /// Destination URL
   final Uri url;
@@ -40,7 +40,7 @@ class IconLink extends StatelessWidget {
 }
 
 class IconLinks extends StatelessWidget {
-  final EzCP config;
+  final EzProvider config;
 
   /// Links, in [Icon] form
   IconLinks(this.config, {super.key});

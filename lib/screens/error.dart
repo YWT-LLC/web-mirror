@@ -14,8 +14,8 @@ class ErrorScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Consumer<EzCP>(
-      builder: (_, EzCP config, __) => WebsiteScaffold(
+    return Consumer<EzProvider>(
+      builder: (_, EzProvider config, __) => WebsiteScaffold(
         config,
         body: EzScreen(
           config,

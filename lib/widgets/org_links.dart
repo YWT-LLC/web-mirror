@@ -10,7 +10,7 @@ import 'package:open_ui/open_ui.dart';
 import 'package:material_ui/material_ui.dart';
 
 class FaHBanner extends StatelessWidget {
-  final EzCP config;
+  final EzProvider config;
 
   /// Fold proteins as Ez as folding clothes
   const FaHBanner(this.config, {super.key});

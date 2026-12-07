@@ -17,8 +17,8 @@ class PresentsScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Consumer<EzCP>(
-      builder: (_, EzCP config, __) => WebsiteScaffold(
+    return Consumer<EzProvider>(
+      builder: (_, EzProvider config, __) => WebsiteScaffold(
         config,
         body: EzScreen(
           config,
@@ -74,7 +74,7 @@ class PresentsScreen extends StatelessWidget {
           //         child: EzElevatedIconButton(
           //           config,
           //           onPressed: () => config.rebuildUI(
-          //             changes: () async => await EzCM.reset(config.isDark, forceOne: true),
+          //             changes: () async => await EzManager.reset(config.isDark, forceOne: true),
           //           ),
           //           icon: EzIcon(config, Icons.refresh),
           //           label: config.ezL10n.gReset,

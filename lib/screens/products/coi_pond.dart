@@ -15,7 +15,7 @@ class CoiPondScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Consumer<EzCP>(builder: (_, EzCP config, __) {
+    return Consumer<EzProvider>(builder: (_, EzProvider config, __) {
       return WebsiteScaffold(
         config,
         body: EzScreen(

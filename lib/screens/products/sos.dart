@@ -17,8 +17,8 @@ class SOSScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Consumer<EzCP>(
-      builder: (_, EzCP config, __) => WebsiteScaffold(
+    return Consumer<EzProvider>(
+      builder: (_, EzProvider config, __) => WebsiteScaffold(
         config,
         body: EzScreen(
           config,
@@ -252,7 +252,7 @@ class SOSScreen extends StatelessWidget {
 }
 
 class _PromoVideo extends StatefulWidget {
-  final EzCP config;
+  final EzProvider config;
 
   const _PromoVideo(this.config);
 

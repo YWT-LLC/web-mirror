@@ -14,7 +14,7 @@ class LiminalScreen extends StatelessWidget {
   const LiminalScreen({super.key});
 
   @override
-  Widget build(BuildContext context) => Consumer<EzCP>(builder: (_, EzCP config, __) {
+  Widget build(BuildContext context) => Consumer<EzProvider>(builder: (_, EzProvider config, __) {
         Widget balance() => Tooltip(
               enableTapToDismiss: false,
               message: l10n(config).gImageCredit(founder),

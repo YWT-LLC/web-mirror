@@ -198,7 +198,7 @@ class Freelancer {
 }
 
 class FreelancerCoin extends StatelessWidget {
-  final EzCP config;
+  final EzProvider config;
   final Freelancer who;
 
   const FreelancerCoin(this.config, this.who, {super.key});
@@ -228,7 +228,7 @@ class FreelancerCoin extends StatelessWidget {
 }
 
 class Group extends StatelessWidget {
-  final EzCP config;
+  final EzProvider config;
   final List<Widget> members;
   final String title;
   final TextStyle? titleStyle;

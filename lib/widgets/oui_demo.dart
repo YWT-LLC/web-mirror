@@ -10,7 +10,7 @@ import 'package:line_icons/line_icons.dart';
 import 'package:material_ui/material_ui.dart';
 
 class OUIDemo extends StatelessWidget {
-  final EzCP config;
+  final EzProvider config;
 
   /// 2 years of work in 3 buttons
   const OUIDemo(this.config, {super.key});
@@ -67,7 +67,7 @@ class OUIDemo extends StatelessWidget {
           child: EzTextIconButton(
             config,
             onPressed: () =>
-                config.rebuildUI(changes: () async => await EzCM.randomize(config.isDark)),
+                config.rebuildUI(changes: () async => await EzManager.randomize(config.isDark)),
             icon: EzIcon(
               config,
               LineIcons.diceD6,
@@ -81,8 +81,8 @@ class OUIDemo extends StatelessWidget {
       config.spacer,
       EzElevatedIconButton(
         config,
-        onPressed: () =>
-            config.rebuildUI(changes: () async => await EzCM.reset(config.isDark, forceOne: true)),
+        onPressed: () => config.rebuildUI(
+            changes: () async => await EzManager.reset(config.isDark, forceOne: true)),
         icon: EzIcon(config, Icons.refresh),
         label: config.ezL10n.gReset,
       ),

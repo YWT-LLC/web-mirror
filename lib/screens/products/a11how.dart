@@ -15,7 +15,7 @@ class A11HowScreen extends StatelessWidget {
   const A11HowScreen({super.key});
 
   @override
-  Widget build(BuildContext context) => Consumer<EzCP>(builder: (_, EzCP config, __) {
+  Widget build(BuildContext context) => Consumer<EzProvider>(builder: (_, EzProvider config, __) {
         return WebsiteScaffold(
           config,
           body: EzScreen(

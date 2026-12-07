@@ -37,7 +37,7 @@ class _LandingScreenState extends State<LandingScreen> with SingleTickerProvider
   // Return the build //
 
   Widget moduleImage(
-    EzCP config, {
+    EzProvider config, {
     required BuildContext context,
     required double iSize,
     required Product product,
@@ -62,8 +62,8 @@ class _LandingScreenState extends State<LandingScreen> with SingleTickerProvider
 
   @override
   Widget build(BuildContext context) {
-    return Consumer<EzCP>(
-      builder: (_, EzCP config, __) {
+    return Consumer<EzProvider>(
+      builder: (_, EzProvider config, __) {
         final double imageSize = ezImageSize(config, context: context);
         final double orbitRadius = imageSize * 1.667;
         final double pondDiameter = (orbitRadius * 2) + imageSize;

@@ -63,7 +63,7 @@ Uri a11howDownload(DLType dlType, String version) => switch (dlType) {
     };
 
 class A11howLink extends StatefulWidget {
-  final EzCP config;
+  final EzProvider config;
 
   const A11howLink(this.config, {super.key});
 
@@ -162,7 +162,7 @@ Uri coiPondDownload(DLType dlType, String version) => switch (dlType) {
     };
 
 class CoiPondLink extends StatefulWidget {
-  final EzCP config;
+  final EzProvider config;
 
   const CoiPondLink(this.config, {super.key});
 
@@ -183,7 +183,7 @@ class _CoiPondLinkState extends State<CoiPondLink> with SingleTickerProviderStat
 
   /// Set an initial download link
   Future<void> initUrl() async {
-    currDL = switch (EzCM.platform) {
+    currDL = switch (EzManager.platform) {
       TargetPlatform.android => DLType.gPlay,
       TargetPlatform.iOS => DLType.iOS,
       TargetPlatform.macOS => DLType.macOS,
@@ -284,7 +284,7 @@ Uri liminalDownload(DLType dlType, String version) => switch (dlType) {
     };
 
 class LiminalLink extends StatefulWidget {
-  final EzCP config;
+  final EzProvider config;
 
   const LiminalLink(this.config, {super.key});
 
@@ -381,7 +381,7 @@ Uri openUIDownload(DLType dlType, String version) => switch (dlType) {
     }; // Having some server troubles, win && deb will be back on track asap (ap could be awhile tho)
 
 class OpenUILink extends StatefulWidget {
-  final EzCP config;
+  final EzProvider config;
 
   const OpenUILink(this.config, {super.key});
 
@@ -400,7 +400,7 @@ class _OpenUILinkState extends State<OpenUILink> {
 
   /// Set an initial download link
   Future<void> initUrl() async {
-    currDL = switch (EzCM.platform) {
+    currDL = switch (EzManager.platform) {
       TargetPlatform.android => DLType.gPlay,
       TargetPlatform.iOS => DLType.iOS,
       TargetPlatform.macOS => DLType.macOS,
@@ -481,7 +481,7 @@ Uri sosDownload(DLType dlType, String version) => switch (dlType) {
     };
 
 class SOSLink extends StatefulWidget {
-  final EzCP config;
+  final EzProvider config;
 
   const SOSLink(this.config, {super.key});
 
@@ -500,7 +500,7 @@ class _SOSLinkState extends State<SOSLink> {
 
   /// Set an initial download link
   Future<void> initUrl() async {
-    currDL = switch (EzCM.platform) {
+    currDL = switch (EzManager.platform) {
       TargetPlatform.iOS || TargetPlatform.macOS => DLType.iOS,
       _ => DLType.gPlay,
     };

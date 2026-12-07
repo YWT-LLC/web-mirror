@@ -31,7 +31,7 @@ class _OpenUIScreenState extends State<OpenUIScreen> {
 
   /// Set the download link
   Future<void> initUrl() async {
-    dlType = switch (EzCM.platform) {
+    dlType = switch (EzManager.platform) {
       TargetPlatform.android => DLType.gPlay,
       TargetPlatform.iOS => DLType.iOS,
       TargetPlatform.macOS => DLType.macOS,
@@ -54,8 +54,8 @@ class _OpenUIScreenState extends State<OpenUIScreen> {
 
   @override
   Widget build(BuildContext context) {
-    return Consumer<EzCP>(
-      builder: (_, EzCP config, __) => WebsiteScaffold(
+    return Consumer<EzProvider>(
+      builder: (_, EzProvider config, __) => WebsiteScaffold(
         config,
         body: EzScreen(
           config,
@@ -288,7 +288,7 @@ class _OpenUIScreenState extends State<OpenUIScreen> {
 }
 
 class _DemoVideo extends StatefulWidget {
-  final EzCP config;
+  final EzProvider config;
 
   const _DemoVideo(this.config);
 

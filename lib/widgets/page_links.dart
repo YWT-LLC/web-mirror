@@ -12,7 +12,7 @@ import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 
 class PageLinks extends StatelessWidget {
-  final EzCP config;
+  final EzProvider config;
 
   /// Internal page links to put in the [AppBar]
   const PageLinks(this.config, {super.key});
@@ -20,7 +20,7 @@ class PageLinks extends StatelessWidget {
   // Define the build(s) //
 
   List<Widget> products(
-    EzCP config, {
+    EzProvider config, {
     required TextStyle? style,
     dynamic Function(bool)? onHover,
   }) =>

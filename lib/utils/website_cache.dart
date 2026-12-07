@@ -45,7 +45,7 @@ class WebsiteCache extends EzAppCache {
   void init(_) {}
 
   @override
-  Future<void> rebuild(EzCP config) async {
+  Future<void> rebuild(EzProvider config) async {
     if (_locale != config.locale) {
       _locale = config.locale;
       _l10n = await Lang.delegate.load(config.locale);
@@ -53,11 +53,11 @@ class WebsiteCache extends EzAppCache {
   }
 }
 
-WebsiteCache _cache(EzCP config) => config.appCache! as WebsiteCache;
+WebsiteCache _cache(EzProvider config) => config.appCache! as WebsiteCache;
 
-Lang l10n(EzCP config) => _cache(config)._l10n;
+Lang l10n(EzProvider config) => _cache(config)._l10n;
 
-Future<ClosedCaptionFile> sosCaptions(EzCP config) => switch (config.locale.languageCode) {
+Future<ClosedCaptionFile> sosCaptions(EzProvider config) => switch (config.locale.languageCode) {
       'ar' => _cache(config)._captionsLib.ar,
       'de' => _cache(config)._captionsLib.de,
       'es' => _cache(config)._captionsLib.es,

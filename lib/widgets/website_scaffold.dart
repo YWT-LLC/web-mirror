@@ -11,7 +11,7 @@ import 'package:open_ui/open_ui.dart';
 import 'package:material_ui/material_ui.dart';
 
 class WebsiteScaffold extends StatelessWidget {
-  final EzCP config;
+  final EzProvider config;
   final Widget? logo;
   final Widget body;
   final List<Widget>? fabs;
@@ -42,7 +42,7 @@ class WebsiteScaffold extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    // Gather the contextual theme data //
+    // Define the build data //
 
     final double toolbarHeight = ezToolbarHeight(
       config,
@@ -185,7 +185,7 @@ class _ExpandedScaffold extends EzScaffold {
 }
 
 class WebsiteDrawer extends StatelessWidget {
-  final EzCP config;
+  final EzProvider config;
   final IconLinks header;
   late final PageLinks _pageLinks;
 
